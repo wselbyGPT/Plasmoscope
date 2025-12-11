@@ -1,0 +1,37 @@
+{
+  "window": 512,
+  "stride": 64,
+  "val_frac": 0.2,
+  "seed": 42,
+  "num_labels": 4,
+  "label2id": {
+    "OTHER": 0,
+    "CDS": 1,
+    "ORI": 2,
+    "PROMOTER_REG": 3
+  },
+  "id2label": {
+    "0": "OTHER",
+    "1": "CDS",
+    "2": "ORI",
+    "3": "PROMOTER_REG"
+  },
+  "plasmids": [
+    {
+      "name": "J01749.1",
+      "path": "data/raw/J01749.gb",
+      "length": 4361
+    },
+    {
+      "name": "L09137.2",
+      "path": "data/raw/L09137.gb",
+      "length": 2686
+    }
+  ],
+  "train_plasmid_indices": [
+    0
+  ],
+  "val_plasmid_indices": [
+    1
+  ]
+}
